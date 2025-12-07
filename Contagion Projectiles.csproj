@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net6.0</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <Nullable>disable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <AssemblyName>Contagion Projectiles</AssemblyName>
+        <RootNamespace>ContagionProjectiles</RootNamespace>
+    </PropertyGroup>
+    <Import Project="..\btd6.targets" />
+</Project>
