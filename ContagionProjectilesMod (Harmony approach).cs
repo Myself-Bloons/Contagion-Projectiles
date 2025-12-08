@@ -23,10 +23,9 @@ using UnityEngine;
 
 namespace ContagionProjectilesHarmony;
 
-/// <summary>
-/// Option B: Doombubbles minimalistic style
-/// Uses CarryProjectileModel (native game behavior) with live value updates via Harmony
-/// </summary>
+//Here I try Doombubbles minimalistic style
+// Uses CarryProjectileModel ( for the native game behavior) with which I'll live value updates via Harmony
+
 public class ContagionProjectilesMod : BloonsTD6Mod
 {
     const string MutationId = "ContagionInfection";
@@ -246,3 +245,4 @@ static class InfectPatch
         bloon.AddMutator(mutator, -1);
     }
 }
+
