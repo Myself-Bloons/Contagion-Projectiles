@@ -188,7 +188,7 @@ static class CarryProjectileEmitPatch
     {
         if (__instance?.carryProjectileModel?.name != "ContagionCarry") return true;
         frameCounter++;
-        return frameCounter % 60 == 0; // ~1 second at 60fps
+        return frameCounter % 60 == 0;
     }
 }
 
